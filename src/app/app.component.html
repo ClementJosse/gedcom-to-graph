@@ -1,14 +1,18 @@
-<!-- src/app/app.component.html -->
-<div class="app-container">
-  <header>
-    GEDCOM-to-Graph
-  </header>
+<div class="container">
+  <h1>🌳 GEDCOM Graph Viewer</h1>
 
-  <main>
+  <div class="upload-zone">
+    <label for="gedFile" class="upload-btn">
+      📂 Importer un fichier .ged
+    </label>
+    <input id="gedFile" type="file" accept=".ged,.gedcom" (change)="onFileSelected($event)" hidden />
+    <span *ngIf="fileName" class="file-name">✅ {{ fileName }}</span>
+  </div>
 
-  </main>
+  <div *ngIf="error" class="error">{{ error }}</div>
 
-  <footer>
-
-  </footer>
+  <div *ngIf="parsedJson" class="json-preview">
+    <h2>Aperçu JSON ({{ parsedJson.length }} entrées)</h2>
+    <pre>{{ parsedJson | json }}</pre>
+  </div>
 </div>

@@ -21,6 +21,7 @@
     "cytoscape-expand-collapse": "^4.1.1",
     "cytoscape-fcose": "^2.2.0",
     "gedcom-js": "^0.3.0",
+    "parse-gedcom": "^2.0.1",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"
@@ -29,6 +30,7 @@
     "@angular-devkit/build-angular": "^19.2.21",
     "@angular/cli": "^19.2.21",
     "@angular/compiler-cli": "^19.2.0",
+    "@types/cytoscape": "^3.21.9",
     "typescript": "~5.7.2"
   }
 }
